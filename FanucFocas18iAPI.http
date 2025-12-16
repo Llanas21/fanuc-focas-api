@@ -1,0 +1,134 @@
+@baseUrl = http://localhost:5000
+@port = 8192
+@ip = 192.168.50.10
+@timeout = 0
+
+### Conectar al CNC
+POST {{baseUrl}}/connections
+Content-Type: application/json
+
+{
+  "ip": "{{ip}}",
+  "port": {{port}},
+  "timeout": {{timeout}}
+}
+###
+GET {{baseUrl}}/status/info
+Content-Type: application/json
+
+###
+GET {{baseUrl}}/program/main
+Content-Type: application/json
+
+###
+POST {{baseUrl}}/control/cycle/start?value=true
+Content-Type: application/json
+
+###
+POST {{baseUrl}}/control/cycle/start?value=false
+Content-Type: application/json
+
+###
+POST {{baseUrl}}/control/cycle/stop?value=true
+Content-Type: application/json
+
+###
+POST {{baseUrl}}/control/cycle/stop?value=false
+Content-Type: application/json
+
+### Obtener handle de la conexión
+GET {{baseUrl}}/connections/handle
+Accept: application/json
+
+### Desconectar
+DELETE {{baseUrl}}/connections
+Accept: application/json
+
+### Leer posiciones absolutas de todos los ejes
+GET {{baseUrl}}/positions/absolute
+Accept: application/json
+
+### Leer posición absoluta de un eje
+GET {{baseUrl}}/positions/absolute/2
+Accept: application/json
+
+### Leer posiciones de máquina de todos los ejes
+GET {{baseUrl}}/positions/machine
+Accept: application/json
+
+### Leer posición de máquina de un eje
+GET {{baseUrl}}/positions/machine/1
+Accept: application/json
+
+###
+POST {{baseUrl}}/control/jog/start
+Content-Type: application/json
+
+{
+  "axis": 4,
+  "direction": 1
+}
+
+###
+POST {{baseUrl}}/control/jog/stop
+Content-Type: application/json
+
+{
+  "axis1": 3,
+  "axis2": 4
+}
+
+###
+POST {{baseUrl}}/control/jog/stop
+Content-Type: application/json
+
+###
+POST {{baseUrl}}/control/cycle/start
+Content-Type: application/json
+
+###
+POST {{baseUrl}}/control/jog/feedrate/start
+Content-Type: application/json
+
+{
+  "axis": 1,
+  "direction": 1,
+  "feedrate": 10
+}
+
+###
+GET {{baseUrl}}/mode
+Accept: application/json
+
+###
+GET {{baseUrl}}/emergency
+Accept: application/json
+###
+GET {{baseUrl}}/alarm
+Accept: application/json
+###
+GET {{baseUrl}}/run
+Accept: application/json
+
+###
+GET {{baseUrl}}/feedrate
+Accept: application/json
+###
+GET {{baseUrl}}/tmmode
+Accept: application/json
+
+###
+POST {{baseUrl}}/feedrate?feedrate=99
+Content-Type: application/json
+
+###
+POST {{baseUrl}}/rapid-traverse?rapidTraverse=50
+Content-Type: application/json
+
+###
+GET {{baseUrl}}/program?programNum=1
+Content-Type: application/json
+
+###
+GET {{baseUrl}}/programs/all
+Content-Type: application/json

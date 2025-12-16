@@ -1,0 +1,9 @@
+C:\Users\josel\source\repos\FanucFocas18iAPI\FanucFocas18iAPI\obj\Release\net9.0\win-x86\PubTmp\Out\FanucFocas18iAPI.exe
+C:\Users\josel\source\repos\FanucFocas18iAPI\FanucFocas18iAPI\obj\Release\net9.0\win-x86\PubTmp\Out\appsettings.Development.json
+C:\Users\josel\source\repos\FanucFocas18iAPI\FanucFocas18iAPI\obj\Release\net9.0\win-x86\PubTmp\Out\appsettings.json
+C:\Users\josel\source\repos\FanucFocas18iAPI\FanucFocas18iAPI\obj\Release\net9.0\win-x86\PubTmp\Out\FanucFocas18iAPI.dll
+C:\Users\josel\source\repos\FanucFocas18iAPI\FanucFocas18iAPI\obj\Release\net9.0\win-x86\PubTmp\Out\FanucFocas18iAPI.deps.json
+C:\Users\josel\source\repos\FanucFocas18iAPI\FanucFocas18iAPI\obj\Release\net9.0\win-x86\PubTmp\Out\FanucFocas18iAPI.runtimeconfig.json
+C:\Users\josel\source\repos\FanucFocas18iAPI\FanucFocas18iAPI\obj\Release\net9.0\win-x86\PubTmp\Out\FanucFocas18iAPI.pdb
+C:\Users\josel\source\repos\FanucFocas18iAPI\FanucFocas18iAPI\obj\Release\net9.0\win-x86\PubTmp\Out\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\josel\source\repos\FanucFocas18iAPI\FanucFocas18iAPI\obj\Release\net9.0\win-x86\PubTmp\Out\Microsoft.OpenApi.dll
